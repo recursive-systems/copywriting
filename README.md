@@ -7,6 +7,10 @@ Follows the open Agent Skills specification, so it works in any compatible clien
 Code, Codex, Cursor, Gemini CLI, OpenCode, Goose, Copilot, Amp, and others. Nothing in the
 skill body is tied to a specific vendor, model, or harness.
 
+**Using an agent?** Hand it this repo link and it should read
+[AGENTS.md](AGENTS.md), which tells it how to install the skill or use it directly without
+installing.
+
 ## Install
 
 ```bash
@@ -18,6 +22,9 @@ npx skills add recursive-systems/copywriting -g
 
 # target specific agents
 npx skills add recursive-systems/copywriting -a claude-code -a codex
+
+# see what's in here without installing
+npx skills add recursive-systems/copywriting --list
 ```
 
 `npx skills` ([vercel-labs/skills](https://github.com/vercel-labs/skills)) resolves each

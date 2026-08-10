@@ -1,6 +1,6 @@
 ---
 name: copywriting
-description: Write or critique direct-response marketing copy — landing pages, headlines, hero sections, CTAs, value propositions, email subject lines and sequences, ad copy, sales letters, product descriptions, taglines, and About pages. Applies tested direct-response principles from Ogilvy, Schwartz, Hopkins, Sugarman, Caples, Halbert, and Cialdini: reader-awareness diagnosis, market sophistication, AIDA/PAS structure, headline scoring, and a specificity-first editing pass. Use whenever producing prose meant to persuade someone to act, or when asked to review, tighten, rewrite, or critique existing marketing copy.
+description: "Use when writing or critiquing anything meant to persuade someone to act — landing pages, headlines, hero sections, CTAs, value propositions, taglines, email subject lines and sequences, ad copy, sales letters, product descriptions, App Store listings, or About pages. Also use when asked to review, tighten, punch up, or rewrite existing marketing copy, or when a draft reads as generic, boastful, or machine-written — even if the user never says 'copywriting' or 'marketing'. Applies direct-response method: diagnose reader awareness and market sophistication before drafting, pick an AIDA or PAS structure, score headlines, and run a specificity-first editing pass. Not for technical documentation, API references, or internal engineering writing."
 license: MIT
 metadata:
   author: recursive-systems
@@ -53,7 +53,9 @@ Weight." Fifth-to-market cannot — a bigger promise is dead on arrival. What's 
 If you can't infer either from context, state the assumption you're writing under in one
 line. Don't silently default.
 
-Detail and the reasoning behind both models: [`references/awareness.md`](references/awareness.md)
+**Load [`references/awareness.md`](references/awareness.md)** when you can't confidently place the
+reader on the table above, when the market is crowded enough that the sophistication ladder
+matters, or when the user pushes back on your diagnosis.
 
 ## 2. Pick a structure
 
@@ -72,7 +74,9 @@ Length follows price and temperature, not taste: above ~$100, complex, cold, or 
 long. Warm, cheap, or already-educated → short. Long copy must still work for skimmers —
 subheads read alone should tell the whole story.
 
-Formulas, hook patterns, and story structures: [`references/formulas.md`](references/formulas.md)
+**Load [`references/formulas.md`](references/formulas.md)** when you're writing long-form (a sales
+page, a full landing page, a sequence), when you need the beat-by-beat proportions of AIDA or
+PAS, or when the piece needs a hook and the obvious ones feel stale.
 
 ## 3. Rules that change the output most
 
@@ -98,17 +102,14 @@ Formulas, hook patterns, and story structures: [`references/formulas.md`](refere
 13. **The offer and the audience beat the copy.** A starving crowd with a mediocre offer
     outperforms brilliant copy aimed at the wrong people. Validate both before polishing prose.
 
-Reading level, rhythm, sensory translation, and the specificity tables:
-[`references/mechanics.md`](references/mechanics.md)
+Load these only when the specific situation calls for them:
 
-Cialdini's six principles and the emotional trigger hierarchy:
-[`references/psychology.md`](references/psychology.md)
-
-Headline rules, the 4 U's scoring system, and proven formulas:
-[`references/headlines.md`](references/headlines.md)
-
-Sales letter and landing page architecture:
-[`references/structure.md`](references/structure.md)
+| Load | When |
+|---|---|
+| [`references/mechanics.md`](references/mechanics.md) | Translating abstract benefits into concrete images, or a draft is technically clean but flat |
+| [`references/psychology.md`](references/psychology.md) | Adding proof, urgency, or authority — **and before writing any scarcity or testimonial claim** |
+| [`references/headlines.md`](references/headlines.md) | Writing or scoring a headline, subhead, or subject line |
+| [`references/structure.md`](references/structure.md) | Laying out a full page or letter, ordering objections, or planning an email sequence |
 
 ## 4. The editing pass
 
@@ -125,7 +126,32 @@ This is where copy gets good. Run every item.
 5. **Count specifics.** Zero numbers, names, or concrete nouns means you wrote a mood, not copy.
 6. **Recheck the opening against §1.** Does it meet the reader where they actually are?
 
-Full editing protocol and the pre-publish checklist: [`references/editing.md`](references/editing.md)
+**Load [`references/editing.md`](references/editing.md)** before delivering anything longer than a
+few lines — it holds the full protocol and the pre-publish checklist.
+
+## Gotchas
+
+Corrections to mistakes that get made by default. These are the highest-value lines in this
+skill.
+
+- **You will drift toward solution-aware copy.** It's the modal register of internet
+  marketing and therefore the center of the training distribution. Re-read your opening
+  against §1 specifically looking for this, every time.
+- **Never invent a number to satisfy rule 3.** The specificity rule creates strong pressure
+  to produce "1,237 customers" when you have no such figure. Fabricating it is worse than the
+  vague version — it's a false claim in published material. If you don't have real numbers,
+  ask for them or write around the gap, and say which you did.
+- **Same for testimonials, logos, and credentials.** If they weren't supplied, you have no
+  social proof. Write the slot and mark it `[testimonial needed]`.
+- **"Cut 50%" means delete, not compress.** Rewriting sentences shorter reconstructs the
+  original draft at a lower word count. Delete whole sentences first, then see what's missing.
+- **The banned list is about the claim, not the word.** Swapping "unlock" for "unleash"
+  changes nothing. The verb is vague because the underlying claim is vague — fix the claim.
+- **Don't apply this skill to technical writing.** READMEs, API docs, error messages, and
+  changelogs want clarity and completeness, not persuasion. A PAS-structured error message is
+  a bad error message.
+- **Ask before inventing the offer.** If price, guarantee, or deadline weren't given, don't
+  fill them in with plausible-sounding defaults. They're business decisions.
 
 ## Banned vocabulary
 
