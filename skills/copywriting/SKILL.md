@@ -110,6 +110,7 @@ Load these only when the specific situation calls for them:
 | [`references/psychology.md`](references/psychology.md) | Adding proof, urgency, or authority — **and before writing any scarcity or testimonial claim** |
 | [`references/headlines.md`](references/headlines.md) | Writing or scoring a headline, subhead, or subject line |
 | [`references/structure.md`](references/structure.md) | Laying out a full page or letter, ordering objections, or planning an email sequence |
+| [`references/machine-tells.md`](references/machine-tells.md) | **Before delivering any draft you wrote**, or when asked why copy reads as generic or AI-written |
 
 ## 4. The editing pass
 
@@ -125,6 +126,9 @@ This is where copy gets good. Run every item.
 4. **Delete the first sentence.** Is the piece better? Usually yes. Ship that version.
 5. **Count specifics.** Zero numbers, names, or concrete nouns means you wrote a mood, not copy.
 6. **Recheck the opening against §1.** Does it meet the reader where they actually are?
+7. **Check the rhythm.** Count words per sentence across a paragraph. If they all land in the
+   15–25 band, the cadence is flat — this is the strongest machine tell there is, and it
+   survives every other edit on this list. Break it deliberately.
 
 **Load [`references/editing.md`](references/editing.md)** before delivering anything longer than a
 few lines — it holds the full protocol and the pre-publish checklist.
@@ -166,6 +170,13 @@ Also banned: the em-dash-and-restate flourish ("It's not a tool — it's a philo
 opening on a rhetorical question you immediately answer.
 
 Every hit is a rewrite, not a synonym swap.
+
+Word-level bans only catch the surface. The structural tells — flat cadence, compulsive
+triads, `**Bold:**` bullet openers, copula avoidance, `-ing` tails, Title Case Headings — are
+the stronger signal now and survive any find-and-replace. They live in
+[`references/machine-tells.md`](references/machine-tells.md), along with the artifacts worth
+grepping for before publish (curly quotes, `utm_source=chatgpt.com`, citation debris,
+unfilled placeholders).
 
 ## Ethics
 

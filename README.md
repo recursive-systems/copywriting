@@ -68,6 +68,7 @@ skills/copywriting/
     ├── mechanics.md            # active voice, reading level, rhythm, specificity
     ├── psychology.md           # Cialdini's six, emotional trigger hierarchy
     ├── structure.md            # sales letter and landing page architecture
+    ├── machine-tells.md        # structural AI tells — cadence uniformity, artifacts
     └── editing.md              # "So What?" test, cut-by-50%, pre-publish checklist
 ```
 
