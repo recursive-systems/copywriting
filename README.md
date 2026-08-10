@@ -1,15 +1,33 @@
 # copywriting
 
-A direct-response copywriting [Agent Skill](https://agentskills.io) — writes and critiques
-marketing copy using principles that were measured rather than asserted.
+Ask an agent for a landing page and you get something fluent and forgettable. It can recite
+"cut the adverbs" on request, so the gap isn't knowledge. At generation time it has no model
+of who is reading and what they already believe, so it writes to the average of its training
+data. The average of the internet is bad copy.
 
-Follows the open Agent Skills specification, so it works in any compatible client: Claude
-Code, Codex, Cursor, Gemini CLI, OpenCode, Goose, Copilot, Amp, and others. Nothing in the
-skill body is tied to a specific vendor, model, or harness.
+This [Agent Skill](https://agentskills.io) makes it diagnose the reader before it drafts.
 
-**Using an agent?** Hand it this repo link and it should read
-[AGENTS.md](AGENTS.md), which tells it how to install the skill or use it directly without
-installing.
+Two questions, both answered before a word gets written. **Who is reading, and what do they
+already believe?** A reader who doesn't yet know they have a problem needs a different opening
+than one comparing three vendors — five states, five different leads. The default failure is
+writing solution-aware copy for a problem-aware reader, which is also the modal register of
+internet marketing and therefore the center of the training distribution.
+
+**And how many competing claims has this market already heard?** In a saturated category a
+bigger promise is dead on arrival. What's left is mechanism or identity.
+
+Only then does it draft. A banned-vocabulary list and a specificity rule constrain the draft
+itself. The editing pass does most of the real work.
+
+## When it loads
+
+Anything meant to persuade someone to act: landing pages, headlines, hero sections, CTAs,
+value props, email subject lines and sequences, ad copy, sales letters, product descriptions,
+taglines, About pages. Also when you ask it to review, tighten, or rewrite existing copy — or
+when a draft reads as generic or machine-written and you want to know why.
+
+Not for technical documentation. Direct-response structure makes a README or an error message
+worse, and the skill says so.
 
 ## Install
 
@@ -33,30 +51,20 @@ symlinks a single canonical copy into each. Use `--copy` where symlinks aren't a
 
 Manual install works too — copy `skills/copywriting/` into your agent's skills directory.
 
-## What it does
+It's plain Markdown against the open [Agent Skills
+specification](https://agentskills.io/specification), so it runs in Claude Code, Codex, Cursor,
+Gemini CLI, OpenCode, Goose, Copilot, Amp, and anything else that reads `SKILL.md`. Nothing in
+the skill body is tied to a specific vendor, model, or harness.
 
-Loads when you're writing or reviewing anything meant to persuade someone to act: landing
-pages, headlines, hero sections, CTAs, value props, email subject lines and sequences, ad
-copy, sales letters, product descriptions, taglines, About pages.
-
-The skill's core claim is that **copy fails structurally before it fails stylistically.** An
-agent asked to write a landing page produces something fluent, grammatical, and forgettable —
-not because it lacks copywriting knowledge, but because at generation time it has no model of
-who is reading and what they already believe. It defaults to the mean of its training data,
-and the mean of the internet is bad copy.
-
-So the skill forces a diagnosis before a draft:
-
-- **Reader awareness** — unaware, problem-aware, solution-aware, product-aware, most-aware.
-  Each takes a different opening. The default failure is writing solution-aware copy for a
-  problem-aware reader.
-- **Market sophistication** — how many competing claims this audience has already heard. In a
-  saturated market a bigger promise is dead on arrival; only mechanism or identity work.
-
-Then it constrains the draft with a banned-vocabulary list, a specificity requirement, and an
-editing pass that does the actual work.
+**Pointing an agent at this repo?** Hand it the link. It should read [AGENTS.md](AGENTS.md),
+which covers installing the skill, using it without installing, and editing it without
+breaking it.
 
 ## Layout
+
+A 200-line `SKILL.md` carries the procedure. Eight reference files hold the detail, and each
+pointer in `SKILL.md` says *when* to load the file rather than just naming it — so the agent
+pulls `headlines.md` when it's scoring a headline and not before.
 
 ```
 skills/copywriting/
@@ -72,15 +80,13 @@ skills/copywriting/
     └── editing.md              # "So What?" test, cut-by-50%, pre-publish checklist
 ```
 
-Progressive disclosure: the agent loads `SKILL.md` when a task matches, and pulls a reference
-file only when it needs the reasoning or the detail behind a rule.
-
 ## Sources
 
 Distilled from the direct-response canon — Ogilvy, Schwartz, Hopkins, Sugarman, Caples,
 Halbert, and Cialdini. These are practitioner heuristics from a field with unusually good
-feedback (mail-order and direct mail reported revenue per variant), but they are heuristics,
-not settled science. Effect sizes are mostly historical and mostly uncontrolled.
+feedback: mail-order and direct mail reported revenue per variant, so the rules that survived
+did so because someone counted. They are still heuristics, not settled science, and the effect
+sizes are mostly historical and mostly uncontrolled.
 
 Two known caveats, both flagged in the files themselves:
 
@@ -91,10 +97,13 @@ Two known caveats, both flagged in the files themselves:
 - Figures like Ogilvy's "five times as many people read the headline" and Caples' 20x
   variation come from mid-century print testing. Directionally reliable, not precise.
 
+The skill has no evals. Nothing here has been measured against a baseline, so treat it as a
+considered opinion rather than a demonstrated improvement.
+
 ## Provenance
 
-Originally written in January 2026 as a standalone manifesto, then restructured into the Agent
-Skills format.
+Written in January 2026 as a standalone direct-response manifesto, then restructured into the
+Agent Skills format in August 2026.
 
 ## License
 
