@@ -19,6 +19,27 @@ bigger promise is dead on arrival. What's left is mechanism or identity.
 Only then does it draft. A banned-vocabulary list and a specificity rule constrain the draft
 itself. The editing pass does most of the real work.
 
+## Why these rules
+
+Four findings shaped the method, and each one changed something specific in the files.
+
+A model cannot tell you which copy will win. Asked to pick the winner of 17,681 real Upworthy
+headline tests, GPT-4 was right 37.85% of the time; marketers managed 52%. Coin-flip noise. So
+the skill enforces gates that are checkable — swap test, specificity, falsifiability — and
+leaves winner-picking to a live test.
+
+Generic output is a training artifact, not a knowledge gap. RLHF pushes a model toward the most
+typical phrasing, which is why a list of ten headlines reads like one headline written ten
+times. The fix is to generate a distribution with explicit probabilities and keep the
+low-probability tail (arXiv:2510.01171).
+
+The audience penalty attaches to *detecting* AI, not to authorship — roughly 21 points of
+preference lost when readers spot it. That is what the machine-tells pass is for.
+
+Drafts are gated on voice-of-customer input because LLM prose measurably lacks content words,
+evidence, and stated certainty. Those are the exact deficits direct response cannot afford, and
+the only source of the missing material is the customer.
+
 ## When it loads
 
 Anything meant to persuade someone to act: landing pages, headlines, hero sections, CTAs,
