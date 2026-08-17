@@ -4,7 +4,7 @@ description: "Use when writing or critiquing anything meant to persuade someone 
 license: MIT
 metadata:
   author: recursive-systems
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Copywriting
@@ -21,10 +21,34 @@ reason you can state out loud.
 Copy fails structurally before it fails stylistically. Polishing sentences in a piece aimed at
 the wrong reader is wasted work, so do these in order:
 
+0. **Gather the blocking inputs** (§0) — voice-of-customer material and a claim inventory.
+   Missing either, stop and ask.
 1. **Diagnose the reader** (§1) — awareness level and market sophistication
 2. **Pick the structure** (§2) — which formula, how long
 3. **Draft** — fast, long, ugly
 4. **Edit** (§4) — this is where the quality comes from
+
+## 0. Blocking inputs
+
+Two inputs gate everything downstream. Every credible practitioner workflow front-loads them,
+and the named failure mode of naive LLM copy is drafting without them: fluent prose assembled
+from imagination, with invented specifics filling the slots where evidence belongs.
+
+| Input | What counts | Why it blocks |
+|---|---|---|
+| **Voice of customer** | Real customer quotes, reviews, support emails, sales-call notes, interview transcripts, survey free-text, a mined VoC corpus file | The reader's own words are the raw material. They cannot be recalled or inferred — only collected. |
+| **Claim inventory** | A list of verifiably true product facts: numbers, outcomes, named customers, pricing, guarantees, dates, integrations | Every specific claim in the finished copy has to trace back to a line in it. |
+
+**If either is missing, STOP and ask the user for it before drafting.** Name what you need and
+the cheapest place to get it (their review page, the last 20 support tickets, a spreadsheet of
+metrics). Don't draft first and ask after — a draft anchors both of you to whatever you made up.
+
+**Waiver.** If the user says to proceed without, you may. The condition: every claim written
+under the waiver ships with a visible placeholder in the copy itself — `[VERIFY]`,
+`[ADD PROOF]`, `[testimonial needed]` — never a plausible invention, and never a real-looking
+number you'd have to walk back. Deliver the list of placeholders alongside the draft so the
+user knows exactly what they owe. Prose that reads finished but isn't verified is the one
+output this skill will not produce silently.
 
 ## 1. Diagnose before drafting
 
@@ -108,7 +132,7 @@ Load these only when the specific situation calls for them:
 |---|---|
 | [`references/mechanics.md`](references/mechanics.md) | Translating abstract benefits into concrete images, or a draft is technically clean but flat |
 | [`references/psychology.md`](references/psychology.md) | Adding proof, urgency, or authority — **and before writing any scarcity or testimonial claim** |
-| [`references/headlines.md`](references/headlines.md) | Writing or scoring a headline, subhead, or subject line |
+| [`references/headlines.md`](references/headlines.md) | Writing or scoring a headline, subhead, or subject line — **and before generating any batch of candidates** |
 | [`references/structure.md`](references/structure.md) | Laying out a full page or letter, ordering objections, or planning an email sequence |
 | [`references/machine-tells.md`](references/machine-tells.md) | **Before delivering any draft you wrote**, or when asked why copy reads as generic or AI-written |
 
@@ -130,8 +154,26 @@ This is where copy gets good. Run every item.
    15–25 band, the cadence is flat — this is the strongest machine tell there is, and it
    survives every other edit on this list. Break it deliberately.
 
+**Then run the second pass — voice-of-customer injection.** Mandatory, not optional polish. Go
+back over the highest-leverage lines (headline, opening, key benefit lines, objection handling)
+and force literal customer language in from the VoC material, noting which verbatim each
+rewrite came from. Steal vocabulary and emotional framing; quote a named customer only with
+permission; never fabricate a verbatim or present synthesized language as a customer quote.
+This is the pass that repairs what LLM prose measurably lacks — content words, evidence,
+stated certainty.
+
+**Then run the gates.** Each is pass/fail, not a score: **swap test** (could a competitor run
+this sentence unchanged?), **specificity** (number, name, timeframe, or mechanism in every
+claim), **falsifiability** (would a competitor genuinely refuse to make this claim?),
+**structural-tell scan** (false agency, process narration, "It's not X. It's Y.", stat-bomb
+openers, the flat cadence from step 7 — full catalog in
+[`references/machine-tells.md`](references/machine-tells.md)). LLM-as-judge quality scoring
+performs at coin-flip level against real A/B outcomes, so enforce what can be checked and leave
+winner-picking to testing.
+
 **Load [`references/editing.md`](references/editing.md)** before delivering anything longer than a
-few lines — it holds the full protocol and the pre-publish checklist.
+few lines — it holds the full protocol, the two-pass VoC procedure, the gate definitions, and
+the pre-publish checklist.
 
 ## Gotchas
 
