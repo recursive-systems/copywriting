@@ -74,6 +74,11 @@ Modern attention economics give you **0.5–3 seconds**. Patterns worth testing:
 | Social proof | "Here's what 1,000+ tests taught me about…" |
 | Relatable pain | "If you've ever stared at a blank page for hours…" |
 
+Generate hook candidates the same way as headlines — as a probability-tagged distribution, and
+keep the low-probability ones. See "Generate a distribution, not a list" in
+[`headlines.md`](headlines.md). A flat list of hooks collapses into the top row of this table
+every time.
+
 ### Fascinations (Bencivenga)
 
 **Formula:** specific promise + curiosity gap + implied benefit.

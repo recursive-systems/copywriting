@@ -75,3 +75,25 @@ Write 20 headlines before judging any of them. The first five are the obvious on
 register everyone else in the category is already writing in. Score the batch with the 4 U's,
 take the top two, and test them against each other rather than trying to pick a winner by
 intuition. Hopkins' rule stands: opinions are worthless where data is available.
+
+### Generate a distribution, not a list
+
+Listing N variants mode-collapses: they come out near-duplicates of each other, all in the same
+register. RLHF typicality bias pulls the model's instincts toward the most expected phrasing,
+and the published training-free fix is to ask for a distribution instead of samples
+(Verbalized Sampling, arXiv:2510.01171).
+
+So: generate **8–10 candidates, each tagged with your estimated probability that a typical
+copywriter handed this brief would produce it.** Then deliberately keep several
+low-probability candidates in the shortlist.
+
+| Headline | P(typical copywriter writes this) |
+|---|---|
+| "Ship faster with AI-powered code review" | 0.40 |
+| "Catch the bug before your customer does" | 0.12 |
+| "Your reviewer is asleep. The PR isn't." | 0.03 |
+
+The low-probability tail is where the untested register lives. Keep it in the shortlist rather
+than filtering to the ones that read most confidently — neither LLMs nor humans reliably
+pre-judge winners, so variants exist to be tested, not ranked by taste. The 4 U's score decides
+what's *shippable*, never which of two shippable headlines wins.

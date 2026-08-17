@@ -42,6 +42,8 @@ write badly — license to leave a sentence that works but isn't symmetrical.
 | **Emoji as decoration** | Emoji prefixing section heads or bullets | Delete |
 | **Numbered-list inflation** | "7 reasons why…" when there are 3 | Say the real number |
 | **Bare noun-phrase bullets** | Fragments that assert nothing | Every bullet makes a claim |
+| **Process narration** | Copy that narrates the drafting or build session — "we started with X, then added Y" — or presupposes the reader watched the project happen. The tell is chronology. | Delete it. The reader arrived cold and wants the result, not the transcript. |
+| **Contrast negation** | "It's not X. It's Y." / "Not because X. Because Y." — the reversal telegraphed a clause ahead | State Y. The negated half is filler, and none of its words are on any banned list. |
 
 ## Sentence constructions
 
@@ -52,6 +54,8 @@ Beyond the banned list, these are the recurring machine grammars:
 - **Superficial `-ing` tails** — "…highlighting its role," "…underscoring the shift,"
   "…ensuring compliance." Vague impact bolted to the end of a sentence. Delete the clause; the
   sentence is usually complete without it.
+- **False agency** — "the data tells us," "the decision emerged," "the design wanted to be…"
+  Decisions don't emerge; someone decides. Name the actor.
 - **Synonym cycling** — rotating developers/engineers/practitioners/builders across a passage
   to avoid repeating a word. Repeat the word. Elegant variation reads as evasion.
 - **Significance inflation** — "marks a watershed moment," "a testament to," "leaves an
